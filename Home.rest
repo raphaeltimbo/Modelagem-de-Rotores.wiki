@@ -1,2 +1,14 @@
-Welcome to the Modelagem-de-Rotores wiki!
-:math:`\frac{ \sum_{t=0}^{N}f(t,k) }{N}`
+====
+Wiki da disciplina de modelagem de rotores.
+====
+
+Todos os participantes da disciplina podem editar este wiki. Para editar o wiki você precisa criar uma conta no GitHub (no topo ao lado direito). 
+Você pode fazer testes de edição na [[Sandbox]]
+
+
+Instalação do Python
+====
+O primeiro passo para a instalação do Python é fazer o download em [[Anaconda Distriburtion|https://www.continuum.io/downloads]]. O python atualmente possui duas versões: 2.7 e 3.5. A versão que utilizaremos é a 3.5.
+A distribuição Anaconda instala o Python e os principais pacotes necessários para o uso científico (SciPy Stack) como Sympy (matemática simbólica), NumPy(arrays), Matplotlib(gráficos), Jupyter(notebooks interativos), pandas(análise de dados) etc. 
+
+Após a instalação podem inicializar o jupyter notebook e rodar o exemplo XXX

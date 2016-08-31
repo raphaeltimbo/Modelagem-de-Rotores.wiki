@@ -11,8 +11,12 @@ Instalação do Python
 O primeiro passo para a instalação do Python é fazer o download em [[Anaconda Distribution|https://www.continuum.io/downloads]]. O python atualmente possui duas versões: 2.7 e 3.5. A versão que utilizaremos é a 3.5.
 A distribuição Anaconda instala o Python e os principais pacotes necessários para o uso científico (SciPy Stack) como Sympy (matemática simbólica), NumPy(arrays), Matplotlib(gráficos), Jupyter(notebooks interativos), pandas(análise de dados) etc. 
 
-Após a instalação podemos fazer o download do [[repositório|https://github.com/raphaeltimbo/Modelagem-de-Rotores/archive/master.zip]] com os arquivos de exemplo. A pasta Modelagem-de-Rotores-master deve ser copiada para C:\Users\(nome do usuário).
+Após a instalação podemos fazer o download do [[repositório|https://github.com/raphaeltimbo/Modelagem-de-Rotores/archive/master.zip]] com os arquivos de exemplo. A pasta Modelagem-de-Rotores-master deve ser copiada para C:\\Users\\(nome do usuário).
 
-Devemos agora buscar o atalho para o Jupyter Notebook iniciá-lo.
+Devemos agora buscar o atalho para o Jupyter Notebook e iniciá-lo.
 
 [[https://github.com/raphaeltimbo/Modelagem-de-Rotores/blob/master/imgs%20wiki/jupyter%20-%20atalho.jpg|alt=octocat]]
+
+Após iniciar o Jupyter devemos buscar a pasta /Modelagem-de-Rotores-master/DESBALANCEAMENTO e abrir o arquivo Desbalanceamento rotativo.ipynb
+
+[[Modelagem-de-Rotores/imgs wiki/jupyter - desbalanceamento.JPG|alt=octocat]]

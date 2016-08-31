@@ -15,8 +15,4 @@ Após a instalação podemos fazer o download do [[repositório|https://github.c
 
 Devemos agora buscar o atalho para o Jupyter Notebook iniciá-lo.
 
-
-
-
-
-# para adicionar imagem [[https://github.com/raphaeltimbo/Modelagem-de-Rotores/blob/master/imgs%20wiki/jupyter%20-%20atalho.jpg|alt=octocat]]
+[[https://github.com/raphaeltimbo/Modelagem-de-Rotores/blob/master/imgs%20wiki/jupyter%20-%20atalho.jpg|alt=octocat]]

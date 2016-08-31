@@ -13,3 +13,4 @@ A distribuição Anaconda instala o Python e os principais pacotes necessários 
 
 Após a instalação podemos inicializar o jupyter notebook e rodar o exemplo 'desbalanceamento rotativo' após fazer o download do [[repositório|https://github.com/raphaeltimbo/Modelagem-de-Rotores/archive/master.zip]].
 
+# para adicionar imagem [[https://github.com/raphaeltimbo/Modelagem-de-Rotores/blob/master/DESBALANCEAMENTO/Slide1.png|alt=octocat]]

@@ -22,4 +22,8 @@ Após iniciar o Jupyter devemos buscar a pasta /Modelagem-de-Rotores-master / DE
 [[https://github.com/raphaeltimbo/Modelagem-de-Rotores/blob/master/imgs%20wiki/jupyter%20-%20desbalanceamento.JPG|alt=octocat]]
 
 As células do notebook são executadas com [shift + enter].
+Mais detalhes do notebook podem ser vistos [[aqui|https://github.com/numerical-mooc/numerical-mooc/blob/master/lessons/00_getting_started/00_03_Intro_to_Jupyter_notebook.md]].
 
+Para usuários de Matlab o manual [[Numpy for Matlab users|https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html]] é recomendado.
+
+O repositório [[scientific-python-lectures|https://github.com/jrjohansson/scientific-python-lectures]] possui um curso muito bom de Python para o uso científico.

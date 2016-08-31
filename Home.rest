@@ -20,3 +20,6 @@ Devemos agora buscar o atalho para o Jupyter Notebook e iniciá-lo.
 Após iniciar o Jupyter devemos buscar a pasta /Modelagem-de-Rotores-master / DESBALANCEAMENTO e abrir o arquivo Desbalanceamento rotativo.ipynb
 
 [[https://github.com/raphaeltimbo/Modelagem-de-Rotores/blob/master/imgs%20wiki/jupyter%20-%20desbalanceamento.JPG|alt=octocat]]
+
+As células do notebook são executadas com [shift + enter].
+

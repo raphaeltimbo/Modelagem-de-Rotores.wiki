@@ -35,5 +35,5 @@ Ao criar o repositório é importante selecionar a caixa 'Initialize this reposi
 
 [[https://guides.github.com/activities/hello-world/create-new-repo.png|alt=octocat]]
 
-Para realizar o upload dos arquivos criados no Jupyter, você deve acessar o repositório e clicar em 'Upload files'.
+Para realizar o upload dos arquivos criados no Jupyter, você deve acessar o repositório e clicar em 'Upload files'.//
 [[https://github.com/raphaeltimbo/Modelagem-de-Rotores/blob/master/imgs%20wiki/upload.PNG|alt=octocat]]

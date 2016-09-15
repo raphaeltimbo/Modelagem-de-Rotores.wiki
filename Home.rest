@@ -27,3 +27,10 @@ Mais detalhes do notebook podem ser vistos [[aqui|https://github.com/numerical-m
 Para usuários de Matlab o manual [[Numpy for Matlab users|https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html]] é recomendado.
 
 O repositório [[scientific-python-lectures|https://github.com/jrjohansson/scientific-python-lectures]] possui um curso muito bom de Python para o uso científico.
+
+Conta no GitHub
+====
+Após criar a conta no GitHub podemos criar um [[novo respositório|https://github.com/new]] para armazenar os trabalhos.
+Ao criar o repositório é importante selecionar a caixa 'Initialize this repository with a README'.
+
+[[https://guides.github.com/activities/hello-world/create-new-repo.png|alt=octocat]]

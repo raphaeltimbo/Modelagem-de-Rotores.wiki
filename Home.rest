@@ -31,9 +31,11 @@ O repositório [[scientific-python-lectures|https://github.com/jrjohansson/scien
 Conta no GitHub
 ====
 Após criar a conta no GitHub podemos criar um [[novo respositório|https://github.com/new]] para armazenar os trabalhos.
+
 Ao criar o repositório é importante selecionar a caixa 'Initialize this repository with a README'.
 
 [[https://guides.github.com/activities/hello-world/create-new-repo.png|alt=octocat]]
 
-Para realizar o upload dos arquivos criados no Jupyter, você deve acessar o repositório e clicar em 'Upload files'.//
+Para realizar o upload dos arquivos criados no Jupyter, você deve acessar o repositório e clicar em 'Upload files'.
+
 [[https://github.com/raphaeltimbo/Modelagem-de-Rotores/blob/master/imgs%20wiki/upload.PNG|alt=octocat]]

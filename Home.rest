@@ -39,3 +39,5 @@ Ao criar o repositório é importante selecionar a caixa 'Initialize this reposi
 Para realizar o upload dos arquivos criados no Jupyter, você deve acessar o repositório e clicar em 'Upload files'.
 
 [[https://github.com/raphaeltimbo/Modelagem-de-Rotores/blob/master/imgs%20wiki/upload.PNG|alt=octocat]]
+
+Após selecionar os arquivos clicar em 'commit changes'.
